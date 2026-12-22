@@ -38,7 +38,7 @@ LofiDesk 主体应用为闭源软件。这个公开仓库用于发布安装包�
 3. 推出磁盘镜像，从“应用程序”打开 LofiDesk。
 4. 在屏幕顶部菜单栏找到云朵耳机图标，打开控制面板。
 
-本次发布文件名为 `LofiDesk-1.0.0-macOS-universal.dmg`。如需验证下载完整性，把同一发布页的 `SHA256SUMS.txt` 与 DMG 放到同一文件夹，在该文件夹打开终端运行：
+本次发布文件名为 `LofiDesk-1.0.1-macOS-universal.dmg`。如需验证下载完整性，把同一发布页的 `SHA256SUMS.txt` 与 DMG 放到同一文件夹，在该文件夹打开终端运行：
 
 ```sh
 shasum -a 256 -c SHA256SUMS.txt

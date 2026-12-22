@@ -1,6 +1,6 @@
 # 第三方源码获取指引
 
-本文件对应 LofiDesk 1.0.0（2026-11-17 分发）的独立第三方组件。LofiDesk 应用主体为闭源软件；这里提供第三方组件依法保留的源码获取途径，不将这些组件改为闭源，也不包含主体的私有源码。
+本文件对应 LofiDesk 1.0.1（2026-12-23 分发）的独立第三方组件。LofiDesk 应用主体为闭源软件；这里提供第三方组件依法保留的源码获取途径，不将这些组件改为闭源，也不包含主体的私有源码。
 
 ## yt-dlp 2026.08.19
 
@@ -71,7 +71,7 @@ QuickJS-NG 使用 **v0.17.0** 官方源码，构建目标为 `arm64;x86_64`、�
 
 以下附件仅属于独立开源组件，不包含 LofiDesk 主体源码。其余固定版本来源与构建材料见上文。
 
-- [third-party-mutagen-1.48.1-source.tar.gz](https://github.com/Michael-IT001/LofiDesk/releases/download/v1.0.0/third-party-mutagen-1.48.1-source.tar.gz)，SHA-256：`8f95637ab9f6f305cec6bd1294e197debe207998e3e068596563c74f86b0a173`。
-- [third-party-pyinstaller-6.22.0-source.tar.gz](https://github.com/Michael-IT001/LofiDesk/releases/download/v1.0.0/third-party-pyinstaller-6.22.0-source.tar.gz)，SHA-256：`8b0166fff4583b374bbe7fa044bf03ddc33cab0f792a665807d96048e63f060e`。
-- [third-party-yt-dlp-2026.08.19-source.tar.gz](https://github.com/Michael-IT001/LofiDesk/releases/download/v1.0.0/third-party-yt-dlp-2026.08.19-source.tar.gz)，SHA-256：`072aad4f2a7604e92155f61a275a4752dc64046c8f6d90df3710525d94cd37c1`。
-- [third-party-yt_dlp_ejs-0.8.0-source.tar.gz](https://github.com/Michael-IT001/LofiDesk/releases/download/v1.0.0/third-party-yt_dlp_ejs-0.8.0-source.tar.gz)，SHA-256：`d5fa1639f63b5c4af8d932495f60689d5370f1a095782c944f7f62a303eb104e`。
+- [third-party-mutagen-1.48.1-source.tar.gz](https://github.com/Michael-IT001/LofiDesk/releases/download/v1.0.1/third-party-mutagen-1.48.1-source.tar.gz)，SHA-256：`8f95637ab9f6f305cec6bd1294e197debe207998e3e068596563c74f86b0a173`。
+- [third-party-pyinstaller-6.22.0-source.tar.gz](https://github.com/Michael-IT001/LofiDesk/releases/download/v1.0.1/third-party-pyinstaller-6.22.0-source.tar.gz)，SHA-256：`8b0166fff4583b374bbe7fa044bf03ddc33cab0f792a665807d96048e63f060e`。
+- [third-party-yt-dlp-2026.08.19-source.tar.gz](https://github.com/Michael-IT001/LofiDesk/releases/download/v1.0.1/third-party-yt-dlp-2026.08.19-source.tar.gz)，SHA-256：`072aad4f2a7604e92155f61a275a4752dc64046c8f6d90df3710525d94cd37c1`。
+- [third-party-yt_dlp_ejs-0.8.0-source.tar.gz](https://github.com/Michael-IT001/LofiDesk/releases/download/v1.0.1/third-party-yt_dlp_ejs-0.8.0-source.tar.gz)，SHA-256：`d5fa1639f63b5c4af8d932495f60689d5370f1a095782c944f7f62a303eb104e`。
